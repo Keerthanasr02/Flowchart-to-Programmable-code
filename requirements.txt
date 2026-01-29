@@ -1,0 +1,10 @@
+numpy
+opencv-python
+torch
+torchvision
+matplotlib
+Pillow
+scikit-image
+easyocr
+networkx
+scipy
